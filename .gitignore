@@ -1,0 +1,15 @@
+Debug/
+Release/
+.settings/
+.metadata/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+*.launch
+.mxproject
